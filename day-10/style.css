@@ -1,0 +1,56 @@
+body{
+    background-color: #f4f7fb;
+}
+
+h1, h2, h3{
+    color: #0b2a6b;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+dt {
+    width: 200px;
+    font-weight: bold;
+}
+        
+header h1{
+    text-align: center;
+}
+        
+footer{
+    text-align: center;
+}
+        
+nav ul{
+    list-style: none;
+        
+}
+
+nav a{
+    text-decoration: none;
+}
+
+#main-title{
+    text-transform: uppercase;
+}
+
+.personal-info{
+    background-color: white;
+}
+
+.skills-table-two{
+    border-collapse: collapse;
+}
+        
+.skills-table-two th, .skills-table-two td {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.page-number{
+    text-align: center;
+}
