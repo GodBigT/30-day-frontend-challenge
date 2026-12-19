@@ -1,0 +1,19 @@
+*{
+    box-sizing: border-box;
+}
+.card{
+    width: 320px;
+    padding: 24px;
+    border-radius: 12px;
+    background-color: green;
+    margin: 40px auto;
+}
+.nature{
+    max-width: 100%;
+    display: block;
+    border-radius: 50%;
+}
+.links{
+    display: block;
+    padding: 12px;
+}
