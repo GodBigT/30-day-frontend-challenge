@@ -1,0 +1,50 @@
+body{
+    background-color: grey;
+    margin: 0px;
+    padding: 0px;
+    position: relative;
+}
+
+header{
+    background-color: pink;
+    position: sticky;
+    top: 0px;
+    z-index: 100;
+}
+
+.back-to-top{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    color: white;
+}
+
+.parent-div{
+    background-color: rgba(122, 95, 95, 0.228);
+    color: black;
+    height: 1200px;
+    width: 800px;
+    position: relative;
+}
+.baby-div1{
+    background-color: red;
+    height: 200px;
+    width: 200px;
+    position: relative;
+}
+.baby-div2{
+    background-color: blue;
+    width: 200px;
+    height: 200px;
+    position: relative;
+}
+.baby-div3{
+    background-color: yellow;
+    width: 200px;
+    height: 200px;
+    position: relative;
+}
+
+nav ul{
+    list-style: none;
+}
