@@ -1,0 +1,65 @@
+/*Phone First*/
+
+.gallery{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.gallery img{
+    width: 100%;
+    object-fit: cover;
+}
+
+.navbar{
+    background-color: beige;
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.navbar li{
+    list-style: none;
+}
+
+.navbar li a{
+    text-decoration: none;
+}
+
+.navbar ul{
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    flex-direction: column;
+}
+
+/*Tablet and Up*/
+@media (min-width: 768px){
+    .navbar ul{
+        flex-direction: row;
+    }
+    .gallery{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+    .gallery img{
+        height: 200px;
+    }
+    .gallery .featured{
+        grid-column: span 2;
+    }
+    .gallery .featured img{
+        height: 300px;
+    }
+}
+
+/*Desktop*/
+@media (min-width: 1024px){
+    .gallery{
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .gallery .featured{
+        grid-column: span 3;
+    }
+    .gallery .featured img{
+        height: 500px;
+    }
+}
