@@ -1,0 +1,201 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f4f7fb;
+}
+
+h1, h2, h3{
+    color: #0b2a6b;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+dt {
+    width: 200px;
+    font-weight: bold;
+}
+        
+header h1{
+    text-align: center;
+}
+        
+footer{
+    text-align: center;
+}
+        
+nav ul{
+    list-style: none;
+        
+}
+
+nav a{
+    text-decoration: none;
+}
+
+#main-title{
+    text-transform: uppercase;
+}
+
+.personal-info{
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+}
+
+.skills-table-two{
+    border-collapse: collapse;
+}
+        
+.skills-table-two th, .skills-table-two td {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.page-number{
+    text-align: center;
+}
+
+.work-experience{
+    padding: 20px;
+    margin: 20px;
+}
+
+.education{
+    padding: 20px;
+    margin: 20px;
+}
+
+.skills-table{
+    padding: 20px;
+    margin: 20px;
+}
+
+.contact-me{
+    padding: 20px;
+    margin: 20px;
+}
+
+.contact-form{
+    padding: 20px;
+    margin: 20px;
+}
+
+.movie{
+    padding: 20px;
+    margin: 20px;
+}
+
+.back-to-top{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: antiquewhite;
+}
+
+.back-to-top a{
+    color: red;
+}
+
+.main-title{
+    text-align: center;
+}
+
+header, .navbar ul{
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+    margin: 0;
+    justify-content: center;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+    min-height: 60vh;
+}
+
+.services{
+    display: flex;
+    height: 200px;
+    width: 200px;
+    font-size: 2em;
+    text-align: center;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex: 1 1 250px;
+}
+
+#service1{
+    background-color: red;
+}
+
+#service2{
+    background-color: pink;
+}
+
+#service3{
+    background-color: green;
+}
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.gallery img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.gallery .featured{
+    grid-column: span 2;
+}
+
+.the-gallery h2{
+    text-align: center;
+}
+
+.the-gallery{
+    padding: 20px;
+    margin: 20px;
+}
+
+.my-service{
+    padding: 20px;
+    margin: 20px;
+}
+
+.btn{
+    display: flex;
+    justify-content: flex-end;
+    padding: 12px 24px;
+    background-color: honeydew;
+    color: red;
+    border-radius: 8px;
+    transition: background-color 2s ease, transform 0.3s ease;
+}
+
+.btn:hover{
+    background-color: orange;
+    color: green;
+    transform: translateY(-8px);
+    box-shadow: rgb(51, 37, 0);
+}
+
+.btn:focus-visible{
+    outline: 3px solid blue;
+    outline-offset: 2px;
+}
