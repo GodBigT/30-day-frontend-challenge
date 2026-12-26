@@ -1,0 +1,275 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.navbar:hover, .navbar:focus-visible{
+    color: red;
+}
+
+:root{
+    --color-haeder-footer: #49b8d3;
+}
+
+header{
+    background-color: var(--color-haeder-footer) ;
+    display: flex;
+    justify-content: space-between;
+    height: auto;
+    flex-wrap: wrap;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header ul{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 5px;
+}
+
+header ul li{
+    list-style: none;
+    text-decoration: none;
+    align-content: center;
+}
+
+header img{
+    width: 80px;
+    padding: 0;
+    margin: 0;
+}
+
+header h3{
+    align-content: center;
+}
+
+header ul li a{
+    position: relative;
+    display: inline-block;
+    padding: 0.5rem 0.75rem;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: color 1s ease-in-out, background-color 1s ease-in-out, transform 1s ease-in-out;
+}
+
+header ul li a::after{
+  content: "";
+  position: absolute;
+  left: 0.75rem;
+  right: 0.75rem;
+  bottom: 0.25rem;
+  height: 2px;
+  background-color: var(--color-brand-primary, #b81212);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.6s ease-in-out;
+}
+
+header ul li a:hover,
+header ul li a:focus-visible {
+  color: var(--color-brand-primary, #b81212);
+  background-color: rgba(184, 18, 18, 0.08);
+  transform: translateY(-2px);
+}
+
+header ul li a:hover::after,
+header ul li a:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.section-welcome{
+    background-color: #e5efad;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.section-welcome img{
+    width: 100%;
+}
+
+.section-welcome h1{
+    text-align: center;
+    font-family: "Lobster Two", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.welcome{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.welcome img{
+    width: 100%;
+}
+
+.metal-mania-regular {
+  font-family: "Metal Mania", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.section-two{
+    box-sizing: border-box;
+    margin: 20px;
+    padding: 20px;
+}
+
+.div-two{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-content: center;
+    gap: 20px;
+}
+
+.div-two p{
+    text-align: center;
+}
+
+.div-two img{
+    width: 100%;
+}
+
+.main-about, .main-admission, .main-academics{
+    text-align: center;
+    margin: 20px;
+    padding: 20px;
+}
+
+.section-about, .section-admission, .section-academics{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 20px;
+    text-align: center;
+    gap: 20px;
+    align-content: center;
+}
+
+.section-about img, .section-admission img, .section-academics img{
+    width: 100%;
+}
+
+.contact{
+    display: grid;
+    padding: 40px 24;
+    margin: 20px;
+    place-items: center;
+}
+
+.contact .form{
+    width: 100%;
+    max-width: 420px;
+    padding: 2.5rem;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+
+.contact .form p{
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin: 0 0 1.5rem;
+}
+
+.contact .form label{
+    font-weight: 600;
+    box-sizing: border-box;
+    width: 100;
+    font-size: 1.15rem;
+    border-radius: 6px;
+}
+
+.contact .form input, .contact .form textarea{
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.contact .form button[type="submit"]{
+    padding: 20px;
+    background-color: bisque;
+    color: blueviolet;
+    transition: background-color 1s ease-in-out, transform 1s ease-in-out;
+}
+
+.contact .form button[type="submit"]:hover, .contact .form button[type="submit"]:focus-visible{
+    background-color: var(--color-haeder-footer);
+    color: greenyellow;
+    transform: translateY(-10px);
+}
+
+footer{
+    background-color:var(--color-haeder-footer);
+    padding: 20px;
+}
+
+footer ul{
+    display: flex;
+    gap: 5px;
+}
+
+footer ul li{
+    list-style: none;
+}
+
+footer ul li a{
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    header{
+        background-color: #59f704;
+        justify-content: space-between;
+    }
+    header img{
+        width: 40px;
+        height: 40px;
+    }
+    header h3{
+        display: none;
+    }
+    footer{
+        background-color: #59f704;
+    }
+    .div-hero{
+        grid-template-columns: 1fr;
+    }
+    footer ul{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .welcome{
+        grid-template-columns: 1fr;
+    }
+    .section-about, .section-admission, .section-academics{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+}
+
+@media (max-width: 375px) {
+    body{
+        background-color: black;
+        color: white;
+    }
+    header{
+        background-color: #046fd4;
+    }
+    footer{
+        background-color: #046fd4;
+    }
+    header ul li a{
+    position: relative;
+    display: inline-block;
+    padding: 0;
+    }
+}
+
+@media (min-width: 1200px) {
+    header ul{
+        gap: 20px;
+}
+
+}
