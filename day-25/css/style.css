@@ -1,0 +1,74 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+#myForm{
+    display: flex;
+    background-color: goldenrod;
+    width: auto;
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    margin: 5rem;
+}
+
+#form-message{
+    font-size: 30px;
+}
+
+h1, h2{
+    text-align: center;
+}
+
+.h2-one{
+    display: flex;
+    background-color: aquamarine;
+    width: 200px;
+    padding: 1.5rem;
+    justify-content: center;
+    justify-self: center;
+}
+
+.ArithButtons{
+    display: flex;
+    width: 100%;
+    height: auto;
+    padding: 2rem;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.count-number{
+    text-align: center;
+    font-size: 50px;
+    margin: 0;
+    
+    
+}
+
+.welcome-card{
+    display: flex;
+    background-color: yellowgreen;
+    width: auto;
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem;
+    margin: 5rem;    
+}
+
+.preview-text{
+    font-size: 40px;
+}
+
+.success {
+  color: green;
+}
+
+.error {
+  color: red;
+}
