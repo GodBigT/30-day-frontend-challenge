@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roland Bistro Bill</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>ROLAND BISTRO</h1>
+        <p>Victoria Island, Lagos.</p>
+        <p>Tel: +234 9070606062</p>
+    </header>
+        <main>
+            <form class="customer-info">
+                <label for="server">Server:</label>
+                <input id="server" name="server" type="text" required>
+
+                <label for="guests">Guests:</label>
+                <input id="guests" name="guests" type="number" min="1" required>
+
+                <label for="date">Date:</label>
+                <input id="date" name="date" type="date" required>
+
+                <label for="time">Time:</label>
+                <input id="time" name="time" type="time" required>
+
+                <label for="bill-amount">Total Bill Amount:</label>
+                <input id="bill-amount" name="bill-amount" type="number" min="0" step="0.01" required>
+
+                <label for="tip-percentage">Tip Percentage:</label>
+                <input id="tip-percentage" name="tip-percentage" type="number" min="0" max="100" step="0.01" required>
+
+                <div class="form-actions">
+                    <button type="submit">Confirm</button>
+                    <button type="reset">Reset</button>
+                </div>
+
+                <p id="generated-ticket" hidden aria-live="polite">
+                    Ticket Number: <span id="ticket-number"></span>
+                </p>
+            </form>
+            <hr>
+            <section class="customer-info-output" aria-live="polite">
+                <h2>Customer Details</h2>
+                <dl>
+                    <dt>Server:</dt>
+                    <dd id="server-output">Not entered</dd>
+
+                    <dt>Guests:</dt>
+                    <dd id="guests-output">Not entered</dd>
+
+                    <dt>Date:</dt>
+                    <dd id="date-output">Not entered</dd>
+
+                    <dt>Time:</dt>
+                    <dd id="time-output">Not entered</dd>
+
+                    <dt>Ticket:</dt>
+                    <dd id="ticket-output">Not entered</dd>
+
+                    <dt>Total Bill Amount:</dt>
+                    <dd id="bill-amount-output">Not entered</dd>
+
+                    <dt>Tip Percentage:</dt>
+                    <dd id="tip-percentage-output">Not entered</dd>
+                </dl>
+            </section>
+
+            <section>
+                <ul>
+                
+                </ul>
+            </section>
+
+            <hr>
+
+            <section class="bill-summary">
+                <p>Subtotal: <span id="subtotal-amount">₦0.00</span></p>
+                <p>Tax (10%): <span id="tax-amount">₦0.00</span></p>
+                <p>Total: <span id="total-amount">₦0.00</span></p>
+            </section>
+
+            <hr>
+
+            <section class="payment-info">
+                <p>Tip: <span id="tip-amount">₦0.00</span></p>
+                <p>Total with Tip: <span id="total-with-tip">₦0.00</span></p>
+            </section>
+
+            <hr>
+
+            <section class="split-bill">
+                <p>Number of Guests: <span id="split-guest-count">Not entered</span></p>
+                <p>Total per Guest: <span id="total-per-guest">Enter number of guests</span></p>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Thank you for dining with us!</p>
+        </footer>
+</body>
+</html>

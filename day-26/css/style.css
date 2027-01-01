@@ -1,0 +1,83 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    align-items: center;
+    align-content: center;
+}
+
+header{
+    background-color:olive;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    padding: 10px;
+    width: 400px;
+    height: auto;
+    align-items: center;
+    text-align: center;
+}
+
+.customer-info, .customer-info-output{
+    background-color: lightblue;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    padding: 10px;
+    width: 400px;
+    height: auto;
+    align-items: left;
+    justify-content: space-between;
+}
+
+.customer-info-output dl{
+    margin: 0;
+}
+
+.customer-info-output dd{
+    margin: 0 0 8px;
+}
+
+.form-actions{
+    display: flex;
+    gap: 8px;
+}
+
+.form-actions button{
+    cursor: pointer;
+    padding: 6px 12px;
+}
+
+.bill-summary, .split-bill, .payment-info{
+    background-color: lightblue;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    padding: 10px;
+    width: 400px;
+    height: auto;
+    align-items: left;
+    justify-content: space-between;
+}
+
+footer{
+    background-color:olive;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    padding: 10px;
+    width: 400px;
+    height: auto;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header, .customer-info, .customer-info-output, .bill-summary, .split-bill, .payment-info, footer{
+    width: min(400px, calc(100vw - 32px));
+}
